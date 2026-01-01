@@ -1,0 +1,7 @@
+{
+  "name": "IronCore CRM",
+  "description": "An industrial-grade heavy equipment maintenance and CRM platform designed for fleet managers, service operations, and field technicians.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
